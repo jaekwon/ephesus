@@ -318,6 +318,11 @@ The First and Second Beasts are introduced immediately after in Revelation 13.
 > book of life of the Lamb slain from the foundation of the world.
 > - Revelation 13:1-8 the First Beast
 
+His "deadly" head wound was miraculously healed, and power will be given to him
+for 3.5 years. Sound familiar? Former president Trump is explicitly playing
+this role. He's not himself the beast of course; he represents something
+greater.
+
 > And the angel said unto me, Wherefore didst thou marvel? I will tell thee the
 > mystery of the woman, and of the beast that carrieth her, which hath the
 > seven heads and ten horns. **The beast that thou sawest was, and is not; and
@@ -522,8 +527,8 @@ Christianity in its own birthplace is not coincidental.
 
 What follows traces the thread of Babylon through several domains: its
 mythological origins in the incestuous cults of Egypt and Mesopotamia, its
-infiltration of the early Church, its codification in the Talmud, and its
-expression in modern politics and banking.
+infiltration of the early Church, its codification in the Talmud, its
+expression in modern politics and banking, and its global reach today.
 
 Both Babylon and Ancient Egypt have incestuous mythologies. Let's start with
 Ancient Egypt.
@@ -911,6 +916,139 @@ and
 
 It is said that Ronald Bernard was found dead in Florida on August 24, 2017,
 but this has not been confirmed.
+
+### Babylon Worldwide
+
+#### The Rothschild Dynasty
+
+The Rothschild family was chosen to be the guardians of the Vatican's treasures
+according to the Jewish Encyclopedia. They were chosen some time in the early
+19th century.
+
+<img src="./images/rothschildcoa.png" />
+
+There are three heads. The first head has what appears to be two horns,
+interestingly in tiled coloring (related to Freemasons?), and a six pointed
+star between the horns. This is similar to the six pointed star in the flag of
+the State of Israel which is called the "Star of David", except that there is
+no such biblical thing as the "Star of David". It simply doesn't exist. What
+the Old Testament does mention is the Star of Remphan and there is also
+something called the Seal of Solomon.
+
+> [The Star of David's] association as a distinctive symbol for the Jewish
+> people and their religion dates to 17th-century Prague. In the 19th century,
+> the symbol began to be widely used by the Jewish communities of Eastern
+> Europe, ultimately coming to represent Jewish identity or religious
+> beliefs. It became representative of Zionism after it was chosen as the
+> central symbol for a Jewish national flag at the First Zionist Congress in
+> 1897. - Wikipedia
+
+As Jacob Rothschild is credited as a founder of Israel, it is clear that it
+comes partly if not chiefly from the Rothschild family crest.
+
+The middle head has the Germanic eagle. The Rothschilds were originally from
+Frankfurt, Germany.
+
+The third head has three feathers in the colors of the biblical Hebrew
+Israelites, but the three feathers are curled on top in the form of the Hebrew
+letter Vav (ו), the sixth letter of the Hebrew alphabet. The three feathers
+therefore spell Vav Vav Vav, or 666.
+
+> And he causeth all, both small and great, rich and poor, free and bond, to
+> receive a mark in their right hand, or in their foreheads: And that no man
+> might buy or sell, save he that had the mark, or the name of the beast, or
+> the number of his name. Here is wisdom. Let him that hath understanding count
+> **the number of the beast: for it is the number of a man; and his number is
+> Six hundred threescore and six**. - Revelation 13:16-18 on the Mark of the
+> Beast.
+
+In the middle of the shield is a smaller shield with the "juddenhut", a hat
+worn by Jews during the middle ages. This embedding of shields is called an
+"escutcheon of pretense" in heraldry and is used to display the arms of the
+bearer's wife; usually not done unless she is an heiress.
+
+<img src="./images/haldemann.png" />
+
+Related is the coat of arms of the Haldemann. Notice the similarity between it
+and the first head of the Rothschild coat of arms. Elon Musk's mother is a
+Haldemann, and has appeared in media with satanic symbolism. But we
+should not be judged by our lineage or genetics as we are each our own
+sovereign individual. Elon is his own individual, and if anything is a victim
+of his circumstances.
+
+#### UK & British Monarchy
+
+<img src="./images/wales_feathers.png" />
+
+You see also the three feathers in the British Monarchy. These three feathers
+are called the Prince of Wales's feathers.
+
+> The Prince of Wales's feathers are the heraldic badge of the Prince of Wales,
+> the heir to the British throne. The badge consists of three white ostrich
+> feathers encircled by a gold coronet. A ribbon below the coronet bears the
+> German motto Ich dien (German: [ɪç ˈdiːn], modern German "ich diene", "I
+> serve"). As well as being used in royal heraldry, the feathers are sometimes
+> used to symbolise Wales itself, particularly in Welsh rugby union and Welsh
+> regiments of the British Army.
+
+<img src="./images/charles666.jpg" />
+
+If it isn't clear that the feathers when in triplets represent the number 666,
+here is Charles in the WEF in front of the Prince of Wales's feathers, each
+feather represented by 6 lines.
+
+The British Monarchy, like the Vatican, plays an overt role in Babylonian
+symbolism. Here are some images from the 2022 Birmingham Commonwealth Games
+opening ceremony, where you can clearly see the tower of babel and as the
+commenter mentions, repeated mentions of the number 72; which is the number of
+languages that split the original builders of the ancient tower of Babel,
+according to mythology.
+
+<img src="./images/babylon_ceremony.png" />
+<img src="./images/babylon_ceremony2.png" />
+
+While the theme may be interpreted to refer to simply global empire, which the
+British empire already was, from 1583 AD to 1997 AD the largest empire to span
+the earth, the connotations with the darker side of Babylonian culture are hard to
+ignore, given that the monarchy seems to be ensnared with something.
+
+<img src="./images/british.jpg" />
+<img src="./images/british2.jpg" />
+<img src="./images/british3.jpg" />
+<img src="./images/british4.jpg" />
+<img src="./images/british5.png" />
+
+> According to the latest tranche of documents, released on Monday night, the
+> victim was once taken to royal property Frogmore Cottage, where they were
+> restrained and tortured with electric shocks by Ghislaine Maxwell.
+>
+> They claim that Andrew and other men watched on as the torture took place.
+>  - [Daily Mail, Dec 26th, 2025](https://www.dailymail.co.uk/news/article-15414507/British-police-ask-FBI-claim-drugged-driven-paedophile-ring-Andrew-Ghislaine-Maxwell-tortured-electric-shocks.html) ([snapshot](./satanism/andrew_epstein_torture.png))
+
+Also related is that the City of London has the highest concentration of
+Freemason lodges in the world, and the British monarchy is part of the
+Freemason secret society.
+
+<img src="./images/royalty_vs_bankster.jpg" />
+
+Who is higher in the hierarchy, the British monarchy, or the Rothschilds?
+Clearly it is the Rothschilds. Not surprising, because the unicorn on
+the British coat of arms is chained, while the unicorn on the Rothschilds'
+coat of arms is unchained.
+
+<img src="./images/britishcoa.png" />
+
+Who holds the keys? The Vatican does of course. There are only two square flags
+for all of the nations, and they are for the Vatican and for the Swiss. The
+Vatican flag has two keys; one presumably which keeps the British unicorn in
+chains, and another perhaps for the Rothschilds to keep the Vatican's assets in
+the vaults of the Swiss mountains.
+
+After all, it was Hitler's WW2 that confiscated all that gold in the Swiss bank
+vaults, never to be reclaimed by their owners who died in the wars and
+holocaust; and Hitler was the bastard grandson of a Rothschild. The same who
+worked with the Zionists to establish the State of Israel, which separately
+credits Jacob Rothschild for its founding.
 
 ## The Jubilee
 
