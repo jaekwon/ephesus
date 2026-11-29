@@ -391,6 +391,10 @@ it the "woman" in scarlet and purple.
 
 ## The Mark of the Beast
 
+TODO: The Covid Vaccine & Lockdown Mandate, association w/ WHO and Bill Gates.
+TODO: Link to https://github.com/tendermint/atom_one/blob/master/README.md#how-to-immunize-against-the-mark-of-the-beast and atom.one.
+TODO: Link to RealID above.
+
 The powers of the world as represented by the WEF are intent on implementing
 the mark of the beast. As per the Book of Revelation:
 
@@ -457,6 +461,11 @@ The seven spirits are given unto the seven churches, to whom seven letters are
 written in the beginning of the Book of Revelation. Of the seven, only two are
 told to prepare for death — not by retribution from God, but by something
 unnamed. They are Smyrna and Sardis.
+
+If we take our leaders at face value, they are telling us — not explicitly, but
+through their actions and their timing as correlated with these beasts — that
+they will exercise their authority to persecute the two churches led by the two
+spirits.
 
 ```
 3:1: And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.
@@ -1260,6 +1269,11 @@ On the heels of the arrest of the Telegram founder is this from Chris
 Pavlovski, founder and CEO of Rumble.
 
 <img src="./images/rumble_threatened.jpg" />
+
+While it's curious that Telegram was founded by a WEF fellow, and Rumble was
+invested in by Peter Thiel; the timing of these events is ominous; almost
+exactly seven years after the revelation 12 encoded timestamp. We should expect
+the erosion of our speech tools to accelerate.
 
 #### On Political Censorship
 
