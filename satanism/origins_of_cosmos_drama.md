@@ -1,1 +1,0 @@
-cosmos/origins_of_cosmos_drama.md
