@@ -318,11 +318,6 @@ The First and Second Beasts are introduced immediately after in Revelation 13.
 > book of life of the Lamb slain from the foundation of the world.
 > - Revelation 13:1-8 the First Beast
 
-His "deadly" head wound was miraculously healed, and power will be given to him
-for 3.5 years. Sound familiar? Former president Trump is explicitly playing
-this role. He's not himself the beast of course; he represents something
-greater.
-
 > And the angel said unto me, Wherefore didst thou marvel? I will tell thee the
 > mystery of the woman, and of the beast that carrieth her, which hath the
 > seven heads and ten horns. **The beast that thou sawest was, and is not; and
@@ -389,116 +384,9 @@ it the "woman" in scarlet and purple.
 > and his number is Six hundred threescore and six.
 > - Revelation 13:11-18
 
-Elon Musk and Peter Thiel are playing the role of the Second Beast (false
-prophet). He is not the only one — there is a whole globalist apparatus behind
-the scenes — but consider how precisely his actions map onto the prophecy:
-
- * **causeth the earth and them which dwell therein to worship the first beast,
-   whose deadly wound was healed**: Elon endorsed Trump immediately after the
-   "alleged" shooting. Peter Thiel also endorsed Trump.
-
- * **he maketh fire come down from heaven on the earth**: SpaceX lands on
-   earth.
-
- * **he had the power to give life unto the image of the beast, that the image
-   of the beast should both speak**: OpenAI, which Elon Musk funded, and admits
-   could unleash demons.
-
- * **he causeth all, ... to receive a mark in their right hand, or in their
-   foreheads**: while it applies also to the mandated vaccine shots, so is Elon,
-   who named Twitter to X on the day of Tisha B'Av, also as in Space"X", and
-   even in the middle of the Neuralink logo. The X app fits in your right hand.
-
- * **that no man might buy or sell, save he that had the mark, or the name of
-   the beast, or the number of his name.**: natural question: to what degree is
-   Twitter sharing information with Palantir or Clearview? (these are companies
-   owned by former PayPal cofounder Peter Thiel). How long until Palentir
-   decides whether one deserves to participate in commerce? Palentir is already
-   used to kill Palestinians deemed terrorists.
-
-_X is the English equivalent of the Hebrew letter Tav of the mark._
-
-<img src="./images/elon_endorses_trump.png" />
-
-_Update April 26th, 2026: Peter Thiel gave a lecture on the anti-Christ (First
-Beast), making the claim in essence that Palentir is not a sword but a shield.
-And many podcast influencers have begun wondering whether Peter Thiel or
-Palentir is the anti-Christ or not. But as the reader can see, this is the wrong
-framing. The question should be, are Peter Thiel and Elon Musk and associates
-collectively part of the false prophet (Second Beast)? "Palentir" itself is
-named after the spear that pierced Jesus. Isn't it obvious?_
-
-But it's not just Elon Musk and Peter Thiel. There was a whole globalist
-apparatus that engineered the Covid19 strain as well as lockdown mandates with
-experimental gene therapy sold as vaccines.
-
-<img src="./images/trump_warpspeed.jpg" />
-
-President Trump started Operation Warp Speed before Biden continued the policies
-of vaccine mandates. They appear to work for the same deep state.
-
-Are they evil, are they being blackmailed, or are they just trolling us?
-
-It's almost like politicians and drug companies are competing with the
-technocrats for the role of the Second Beast. But it makes even more morbid
-sense when you consider them working together: the vaccine mandate working
-alongside a panopticon control grid to ensure compliance with experimental
-genetic therapy sold as a "vaccine".
-
-It should also be noted that it is Sam Altman who turned the non-profit OpenAI
-into a for-profit, and is now speaking in public about how concerned he is
-about the technology his company created being misused for fraud and such. I
-can attest to the fact that since 2022 or 2023 there have been a lot of AI bots
-on Twitter, and by 2025 there are entire ecosystems of AI bots that are
-designed to scam Twitter users of their crypto tokens.
-
-TODO: Write more on AI specifically.
-
-### Islam and the Second Beast
-
-It is worth noting that President Trump has been making deals with Saudi Arabia
-— the seat of Sunni Islam — while waging war against Shiite Iran. The
-Sunni-Shiite divide, rooted in a succession dispute after Mohammad's death, has
-shaped the geopolitics of the Middle East for over a millennium, and these
-alliances carry prophetic weight given the region's centrality to biblical and
-Islamic eschatology. The question of who fulfills the role of the "beast from
-the earth" (the false prophet) extends beyond any single figure.
-
-Islamic hadith prophecies describe Isa (Jesus) returning alongside the Mahdi to
-"break the cross" — and across parts of the northern hemisphere, radical
-Islamist movements have been destroying churches and crosses, and in some cases
-killing Christians. This pattern is striking in light of Revelation's
-prophecies, though it must be distinguished from the faith of the vast majority
-of Muslims, who would find such violence abhorrent.
-
-The Quran itself draws a distinction between the Vatican-style trinitarians and
-the "people of the book." Much of this document demonstrates how the Vatican
-has, by its own symbolism and history, aligned itself with the Harlot of
-Babylon — a position that mainstream Islam has also long critiqued, albeit from
-different theological premises.
-
-The question of whether Islam's rapid growth and the devoutness of its
-adherents fulfills any prophetic role is a sensitive one. What can be said is
-that peace between Christians and Muslims depends on mutual understanding: for
-Muslims to engage more deeply with the teachings of Jesus as recorded in the
-Gospels, and for Christians to recognize the moral seriousness of the Quran's
-ethical demands. Both traditions, at their best, call for the protection of the
-innocent and the worship of one God.
-
-The theological distinction is real — Islam does not accept Jesus as the
-begotten Son of God — but the shared reverence for Jesus as a prophet provides
-common ground. Where radical elements in any tradition exploit religion for
-violence, the faithful of both traditions have reason to stand together against
-it.
-
 ## The Mark of the Beast
 
-TODO: The Covid Vaccine & Lockdown Mandate, association w/ WHO and Bill Gates.
-TODO: Link to https://github.com/tendermint/atom_one/blob/master/README.md#how-to-immunize-against-the-mark-of-the-beast and atom.one.
-TODO: Link to RealID above.
-
-The powers of the world as represented by the WEF are intent on implementing
-the mark of the beast. As per the Book of Revelation:
+As per the Book of Revelation:
 
  * The nations of the world were deceived by pharmakia/medicine (Revelation 18:23)
  * The mark (in original Koine Greek, a needle prick) is required to buy or sell (Revelation 13:17)
@@ -513,37 +401,6 @@ appears to me that the white-hats have shepherded the black-hats into following
 a script that ends up exposing them when it is too late. And now the "true
 Christians" have indeed exposed the NWO agenda, and this awareness is growing
 exponentially.
-
-This control grid is not new. It was warned about decades ago by those who
-paid for it with their lives. JFK spoke of a "monolithic and ruthless
-conspiracy that relies on covert means" and was assassinated in 1963.
-[https://odysee.com/@Real_Solutions:b/JFK's-Monolithic-Conspiracy-Revelation:7](https://odysee.com/@Real_Solutions:b/JFK's-Monolithic-Conspiracy-Revelation:7)
-[https://www.youtube.com/watch?v=RhkjYJAHCjM](https://www.youtube.com/watch?v=RhkjYJAHCjM).
-Senator Larry McDonald whistleblew about the same control grid in the 70's, and
-his plane was soon after shot down.
-[https://odysee.com/@Commentator:e4/Former_US_Congressman_Larry_McDonald:1](https://odysee.com/@Commentator:e4/Former_US_Congressman_Larry_McDonald:1)
-[https://twitter.com/Xx17965797N/status/1578662395358384128](https://twitter.com/Xx17965797N/status/1578662395358384128).
-
-Today, we are experiencing this control grid firsthand through the WEF and its
-young global leaders — Fauci, Gates, Gavin Newsom, Trudeau — and even through
-the war between Zelensky and Putin. The WEF, whose leader Schwab boasted about
-having infiltrated government cabinets, wants us to "own nothing and be happy".
-If it isn't clear enough, their logo even includes a subtle 666.
-
-Bill Gates made it clear that it's about population control. He whistleblew by
-subtle means, such as by showing the book "How to Lie with Statistics", and
-remarking about Epstein's death that "one has to be careful". Will Bill Gates
-be redeemed?
-
-_Update: Trump was re-elected president in November 2024._
-
-The clear danger, for those with eyes to see, is this: those who spoke out
-against the vaccine mandate
-are being compiled by the panopticon of the technocrats. With drug companies,
-politicians, judges, and police working together, they will arrest those
-dissenters and witnesses, so that the population reduction agenda of the elites
-can play out as they wish. This is the most straightforward interpretation of
-what is presented, albeit in the disguised language of biblical steganography.
 
 ## The Two Witnesses
 
@@ -568,11 +425,6 @@ The seven spirits are given unto the seven churches, to whom seven letters are
 written in the beginning of the Book of Revelation. Of the seven, only two are
 told to prepare for death — not by retribution from God, but by something
 unnamed. They are Smyrna and Sardis.
-
-If we take our leaders at face value, they are telling us — not explicitly, but
-through their actions and their timing as correlated with these beasts — that
-they will exercise their authority to persecute the two churches led by the two
-spirits.
 
 ```
 3:1: And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.
@@ -757,79 +609,7 @@ who "scandalize" children. He is the protector of children, in spirit and in
 the word, and for this Christianity is attacked, subverted, and hated.
 
 Many are turned away from Christianity because of the abuses of the church and
-clerics. The Vatican, along with Catholic church leaders, (surely!) knowingly
-gives off hints that they are playing the role of the Whore of Babylon.
-
-<img src="./images/vatican_babylon.jpg" />
-<img src="./images/dagon_mitre.jpg" />
-
-(While this figure is (probably) not Dagon, the resemblance with fish is clear.
-Why would they wear that hat, clearly resembling a fish head, when there was
-already the (probably) myth that it was associated with Dagon? (What are the
-other origin stories of the "mitre hat", and for how long have they been
-worn?).
-
-> The first to cast doubt on the "fish" etymology was Hartmut Schmökel [de] in
-> his 1928 study of Dagan, though he initially nonetheless suggested that while
-> Dagon was not in origin a "fish god", the association with dâg "fish" among
-> the maritime Canaanites (Phoenicians) would have affected the god's
-> iconography.[113] However, later he correctly identified it as a medieval
-> invention. - Wikipedia
-
-Popular conspiracy theory states that the Vatican had been
-run/infiltrated/subverted by a "gay lobby", which was indirectly confirmed also
-by the Pope.
-
-<img src="./images/pope_spirangle.png" />
-<img src="./images/fbi.jpg" />
-
-> The ‘gay lobby’ is mentioned, and it is true, it is there … We need to see
-> what we can do.”
-> - Pope Francis
-
-What is the relationship between the gay lobby and Babylon? William Cooper
-explored this in his podcast series "Mystery Babylon" — in particular around
-episode 42, where he describes the origin of the Freemasons as a reaction to the
-persecution of atheists, Protestant reformers, and homosexual people by the
-Jesuit order.
-
-Cooper later appeared in an interview with Alex Jones, after which Cooper
-reported that Jones had manipulated the interview segments to make him look bad.
-Cooper was eventually shot and killed by police. (He documents his conflict
-with Jones in his book "Behold a Pale Horse".)
-
-How many police officers are Freemasons? How many judges? We in the US have
-freedom of religion and belief, but at what point does secret fraternal loyalty
-cross from "influencing" into outright subversion of the institutions it
-infiltrates?
-
-Trump, it is said, is a Scottish Rite Freemason, and it appears that some such
-secret organization performed a ritual — a magic "trick" — in order to whip
-Christian men into supporting war in the Middle East.
-
-_Update: Trump was re-elected in 2024 and escalated conflict with Iran._
-
-The ritual screams that
-Trump represents the First Beast of Revelation: Freemasonry helping build the
-new Babylon, with an ear that was "miraculously healed", just as the head of
-the First Beast.
-
-> And the ten horns which thou sawest upon the beast, these shall hate the
-> whore, and shall make her desolate and naked, and shall eat her flesh, and
-> burn her with fire.
-> - Revelation 17:16
-
-Jesus said, from vows such as those Freemasons swear to protect each other
-over others, comes evil.
-
-> Again, ye have heard that it hath been said by them of old time, Thou shalt
-> not forswear thyself, but shalt perform unto the Lord thine oaths: But I say
-> unto you, **Swear not at all**; neither by heaven; for it is God's throne:
-> Nor by the earth; for it is his footstool: neither by Jerusalem; for it is
-> the city of the great King. Neither shalt thou swear by thy head, because
-> thou canst not make one hair white or black. But **let your communication be,
-> Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil**.
-> - Matthew 5:33-37
+clerics.
 
 Could even the beast be forgiven?
 
@@ -1085,11 +865,6 @@ On the heels of the arrest of the Telegram founder is this from Chris
 Pavlovski, founder and CEO of Rumble.
 
 <img src="./images/rumble_threatened.jpg" />
-
-While it's curious that Telegram was founded by a WEF fellow, and Rumble was
-invested in by Peter Thiel; the timing of these events is ominous; almost
-exactly seven years after the revelation 12 encoded timestamp. We should expect
-the erosion of our speech tools to accelerate.
 
 #### On Political Censorship
 
