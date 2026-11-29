@@ -386,7 +386,8 @@ it the "woman" in scarlet and purple.
 
 ## The Mark of the Beast
 
-As per the Book of Revelation:
+The powers of the world as represented by the WEF are intent on implementing
+the mark of the beast. As per the Book of Revelation:
 
  * The nations of the world were deceived by pharmakia/medicine (Revelation 18:23)
  * The mark (in original Koine Greek, a needle prick) is required to buy or sell (Revelation 13:17)
@@ -401,6 +402,32 @@ appears to me that the white-hats have shepherded the black-hats into following
 a script that ends up exposing them when it is too late. And now the "true
 Christians" have indeed exposed the NWO agenda, and this awareness is growing
 exponentially.
+
+This control grid is not new. It was warned about decades ago by those who
+paid for it with their lives. JFK spoke of a "monolithic and ruthless
+conspiracy that relies on covert means" and was assassinated in 1963.
+[https://odysee.com/@Real_Solutions:b/JFK's-Monolithic-Conspiracy-Revelation:7](https://odysee.com/@Real_Solutions:b/JFK's-Monolithic-Conspiracy-Revelation:7)
+[https://www.youtube.com/watch?v=RhkjYJAHCjM](https://www.youtube.com/watch?v=RhkjYJAHCjM).
+Senator Larry McDonald whistleblew about the same control grid in the 70's, and
+his plane was soon after shot down.
+[https://odysee.com/@Commentator:e4/Former_US_Congressman_Larry_McDonald:1](https://odysee.com/@Commentator:e4/Former_US_Congressman_Larry_McDonald:1)
+[https://twitter.com/Xx17965797N/status/1578662395358384128](https://twitter.com/Xx17965797N/status/1578662395358384128).
+
+Today, we are experiencing this control grid firsthand through the WEF and its
+young global leaders — Fauci, Gates, Gavin Newsom, Trudeau — and even through
+the war between Zelensky and Putin. The WEF, whose leader Schwab boasted about
+having infiltrated government cabinets, wants us to "own nothing and be happy".
+If it isn't clear enough, their logo even includes a subtle 666.
+
+_Update: Trump was re-elected president in November 2024._
+
+The clear danger, for those with eyes to see, is this: those who spoke out
+against the vaccine mandate
+are being compiled by the panopticon of the technocrats. With drug companies,
+politicians, judges, and police working together, they will arrest those
+dissenters and witnesses, so that the population reduction agenda of the elites
+can play out as they wish. This is the most straightforward interpretation of
+what is presented, albeit in the disguised language of biblical steganography.
 
 ## The Two Witnesses
 
@@ -495,7 +522,8 @@ Christianity in its own birthplace is not coincidental.
 
 What follows traces the thread of Babylon through several domains: its
 mythological origins in the incestuous cults of Egypt and Mesopotamia, its
-infiltration of the early Church, and its codification in the Talmud.
+infiltration of the early Church, its codification in the Talmud, and its
+expression in modern politics and banking.
 
 Both Babylon and Ancient Egypt have incestuous mythologies. Let's start with
 Ancient Egypt.
@@ -609,7 +637,79 @@ who "scandalize" children. He is the protector of children, in spirit and in
 the word, and for this Christianity is attacked, subverted, and hated.
 
 Many are turned away from Christianity because of the abuses of the church and
-clerics.
+clerics. The Vatican, along with Catholic church leaders, (surely!) knowingly
+gives off hints that they are playing the role of the Whore of Babylon.
+
+<img src="./images/vatican_babylon.jpg" />
+<img src="./images/dagon_mitre.jpg" />
+
+(While this figure is (probably) not Dagon, the resemblance with fish is clear.
+Why would they wear that hat, clearly resembling a fish head, when there was
+already the (probably) myth that it was associated with Dagon? (What are the
+other origin stories of the "mitre hat", and for how long have they been
+worn?).
+
+> The first to cast doubt on the "fish" etymology was Hartmut Schmökel [de] in
+> his 1928 study of Dagan, though he initially nonetheless suggested that while
+> Dagon was not in origin a "fish god", the association with dâg "fish" among
+> the maritime Canaanites (Phoenicians) would have affected the god's
+> iconography.[113] However, later he correctly identified it as a medieval
+> invention. - Wikipedia
+
+Popular conspiracy theory states that the Vatican had been
+run/infiltrated/subverted by a "gay lobby", which was indirectly confirmed also
+by the Pope.
+
+<img src="./images/pope_spirangle.png" />
+<img src="./images/fbi.jpg" />
+
+> The ‘gay lobby’ is mentioned, and it is true, it is there … We need to see
+> what we can do.”
+> - Pope Francis
+
+What is the relationship between the gay lobby and Babylon? William Cooper
+explored this in his podcast series "Mystery Babylon" — in particular around
+episode 42, where he describes the origin of the Freemasons as a reaction to the
+persecution of atheists, Protestant reformers, and homosexual people by the
+Jesuit order.
+
+Cooper later appeared in an interview with Alex Jones, after which Cooper
+reported that Jones had manipulated the interview segments to make him look bad.
+Cooper was eventually shot and killed by police. (He documents his conflict
+with Jones in his book "Behold a Pale Horse".)
+
+How many police officers are Freemasons? How many judges? We in the US have
+freedom of religion and belief, but at what point does secret fraternal loyalty
+cross from "influencing" into outright subversion of the institutions it
+infiltrates?
+
+Trump, it is said, is a Scottish Rite Freemason, and it appears that some such
+secret organization performed a ritual — a magic "trick" — in order to whip
+Christian men into supporting war in the Middle East.
+
+_Update: Trump was re-elected in 2024 and escalated conflict with Iran._
+
+The ritual screams that
+Trump represents the First Beast of Revelation: Freemasonry helping build the
+new Babylon, with an ear that was "miraculously healed", just as the head of
+the First Beast.
+
+> And the ten horns which thou sawest upon the beast, these shall hate the
+> whore, and shall make her desolate and naked, and shall eat her flesh, and
+> burn her with fire.
+> - Revelation 17:16
+
+Jesus said, from vows such as those Freemasons swear to protect each other
+over others, comes evil.
+
+> Again, ye have heard that it hath been said by them of old time, Thou shalt
+> not forswear thyself, but shalt perform unto the Lord thine oaths: But I say
+> unto you, **Swear not at all**; neither by heaven; for it is God's throne:
+> Nor by the earth; for it is his footstool: neither by Jerusalem; for it is
+> the city of the great King. Neither shalt thou swear by thy head, because
+> thou canst not make one hair white or black. But **let your communication be,
+> Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil**.
+> - Matthew 5:33-37
 
 Could even the beast be forgiven?
 
@@ -773,11 +873,89 @@ system and a manual for convoluted justifying of all sins.
 
 (also see http://www.come-and-hear.com/dilling/chapt05.html)
 
+### Babylon in Banking
+
+It is said that "the love of money is the root of all evil", and it appears that there is
+the uttermost depth of meaning in its truth.
+
+<img src="./images/ronald_bernard.png" />
+
+From "Confessions of Illuminati Ronald Bernard":
+
+> **Bernard**: I was no longer capable of functioning optimally. My performance
+> started to shake and I had refused tasks. I had not participated. **The purpose
+> of the whole thing, eventually, in that world, is that they have everybody in
+> their pocket. You need to be susceptible to blackmail**. And blackmailing me
+> proved to be very hard if I look back on it. **They wanted to do that through
+> those children. And that broke me**.
+>
+> **Interviewer**: Is that – you are not telling me something new – what they
+> also do in politics?
+>
+> **Bernard**: If you google this, you’ll find enough worldwide witness
+> accounts to
+> know this isn’t a Walt Disney fairy tale. Unfortunately **the truth is that
+> worldwide they have been doing this for thousands of years**. I once studied
+> theology and even in the Bible you find references to these practices with
+> Israelites. **The reason the first 10 tribes were banished to Babylonia was
+> because of these rituals with children. Including the sacrificing of children.
+> So this is pertinent, all this made me believe, because I realized there was
+> more to life than meets the eye**. There is a whole invisible world. It is
+> real.  You really do talk about a dark force and a manifestation of light. So I
+> resorted to studying theology to make sense of it all.
+
+(see more [here](./RONALD_BERNARD.md) and
+[here](https://scientificprogress.substack.com/p/confessions-of-illuminati-ronald)
+and
+[here](https://odysee.com/@QuantumRhino:9/Revelations-by-an-Insider--The-Ronald-Bernard-Interviews--Part-1-5:5)).
+
+It is said that Ronald Bernard was found dead in Florida on August 24, 2017,
+but this has not been confirmed.
+
 ## The Jubilee
 
 XXX include relevance of the overdue jubilee.
 
 --
+
+Consider this: the same photographer who photographed Bush during 9/11 — while
+the kids were chanting "PLANE MUST HIT STEEL" — also photographed Trump, who
+said "IF YOU REALLY WANT TO TALK ABOUT SOMETHING... TAKE A LOOK AT THIS" as
+he dodged and his ear got "hit".
+
+Some common objections:
+
+> It wasn't a mortal head wound.
+
+It was for Hitler.
+
+> It wasn't a sword.
+
+The right ear is the one nicked by a sword during knighting.
+
+> Someone died.
+
+9/11 was an inside job too, to get us into the Middle East. Remember the lies
+about WMDs.
+
+> It was God.
+
+Again, 9/11 was an inside job. And "Crooks" and "Cheatle"?! Audio forensics
+showed that there were two shooters — enough to stage a live magic show. MAGA
+literally means magic. Black MAGA is obviously black magic.
+
+Bush was Skull & Bones; Trump is Scottish Rite. 9/11 was foreshadowed in media
+— the Simpsons, and Back to the Future with Biff and a time machine that had
+to go 88 MPH (88 = HH = Hitler).
+
+My point is this: whoever is running this show wants the prophecies to be
+fulfilled. It's a double-edged sword though — in the end, things turn out OK,
+but not for most people. Read and understand what comes next.
+
+There's also no guarantee that the man behind the curtain wants ALL the
+prophecies to be fulfilled. So prepare for the worst.
+
+As for blackmail — it loses its power when the right side has copies too.
 
 As for the conflict in the Middle East: I want peace, but the prophecies seem
 to say something different.
@@ -831,6 +1009,85 @@ but you are not alone in this.
 --
 
 ## Misc
+
+### US Federal Reserve
+
+(See also [The U.S. Dollar, Silver, and Gold](./usdollar) for the history of
+U.S. silver coins, the one dollar bill, and Fort Knox gold.)
+
+Continuing on with the Rothschild related history, there's much to be said
+about the US Federal Reserve, or FED for short.
+
+There is already much written about the Federal Reserve Act, and Jekyll Island
+such as in the books "The Creature of Jekyll Island" by George Edward Griffin
+and "Secrets of the Federal Reserve" by Eustace Mullins, but what's not as well
+known is what preceded the passing of the Federal Reserve act as it relates
+to the Titanic.
+
+<img src="./images/titanic3.jpg" />
+
+The above meme is about as far as most people's knowledge goes: that three
+key figures opposed to the Federal Reserve were murdered by the intentional
+sinking of the Titanic, and that JP Morgan — who owned the ship and threw the
+party — cancelled his ticket at the last minute. But there is more to the
+story.
+
+<img src="./images/titanicburn.jpg" />
+
+The Titanic was known to have a fire in the engine room even during boarding by
+the passengers.
+
+<img src="./images/titanichull.png" />
+
+Recently in 2022 a scan of the Titanic was carried out by Magellan Ltd, and the
+scan results were published on BBC. You can see the hull blown out in a way
+that would be consistent with an explosion in the engine room.
+
+<img src="./images/titanicotherside.jpg" />
+
+The other side does not have such a deformation.
+
+<img src="./images/isadorstraus.jpg" />
+
+In the ship was Isador Straus who was elected treasurer of the National
+Citizen's League for the Promotion of a Sound Banking System. While Straus was
+in favor of banking reform, he would have opposed the federal reserve which is
+controlled by both political and financial special interests. He vowed to alert
+the public to any banking reform laws and appeared a few times in the NYTimes,
+even corresponding with the editor of the NYTimes.
+
+One year after the Titanic sank the Federal Reserve Act was passed (albeit
+unconstitutionally), and then another year after that was WW1. The timing is
+not mere coincidence.
+
+The other conspiracies concerning insurance fraud regarding a potential
+swapping of the Titanic and Olympic; the Hollywood romance movie "The Titanic",
+and even the book about the sinking of the Titanic which was published prior to
+the sinking of the Titanic, are all misdirection distractions in comparison to
+what was accomplished in the end -- the passing of the Federal Reserve Act and
+the beginning of the greatest swindle in US history, if not the world.
+
+The Rothschild dynasty was represented by at least Paul Warburg:
+
+> Paul Warburg was probably the most important person at the 1913 Federal
+> Reserve establishment meeting on Jekyll Island because of his knowledge of
+> banking as it was practiced in Europe. He was a partner in Kuhn, Loeb &
+> Company and was a representative of the Rothschild banking dynasty in England
+> and France where he maintained a very close working relationships throughout
+> his entire career with his brother, Max Warburg, who was the head of the
+> Warburg banking consortium in Germany and the Netherlands. He was also one of
+> the wealthiest men in the world at the time.
+>
+> He also called for and attended the founding of the Council on Foreign
+> Relations in 1921. The CFR being another tool of the global elite used to
+> oversee US foreign policy. - [clarityofsignal.com](https://clarityofsignal.com/2017/01/04/the-rothschilds-representative-at-1913-federal-reserve-the-cfr-i-g-farben/)
+
+On June 18th, 2023, the OceanGate submersible "The Titan" suffered a catastrophic
+implosion while visiting the Titanic, instantly killing all five passengers
+aboard including the CEO and his son, allegedly. On the board of the company
+was of course a Rothschild.
+
+<img src="./images/oceangate.png" />
 
 ### Free Speech vs Assisting Harm
 
@@ -905,3 +1162,42 @@ For those who want more conflict for their agenda, consider the changing nature
 of our reality (as per Luke 12:2-3) in the information age, and what awaits
 those who kill or jail others in order to maintain their control over public
 discourse and thinking.
+
+### Satanism in Media
+
+Stanley Kubrick directed the movie "Eyes Wide Shut" about a secretive group of
+elites with strange rituals and even ritual murder.
+
+<img src="./images/eyeswideshut.png" />
+
+But Stanley was murdered 4 months before the movie premiered, and the ending of
+the movie was changed. In the original movie Tom Cruise and Nicole Kidman play
+the role of two parents that decide to sacrifice their own daughter to the
+system. In the modified ending it is not clear; though it is clear that their
+daughter might have been lost during a long conversation between the two in a
+busy mall.
+
+The movie is inspired by actual parties hosted by the Rothschilds.
+
+<img src="./images/rothschildparty1.jpg" />
+<img src="./images/rothschildparty2.jpg" />
+
+Another film from Stanley Kubrick "The Shining" includes the colors and symbols
+of Freemasonry degrees from 1 to 33. TODO include source in a separate file.
+
+----
+
+Mariah Carey's mother and sister tragically died late August of 2024.
+
+<img src="./images/carey2.png" />
+
+This comes after her sister sued her mother for childhood abuse, where she also
+testified to children and sometimes babies being killed in a satanic ritual.
+
+----
+
+<img src="./images/carey.png" />
+
+Ye, formerly known as Kanye, had made similar remarks about satanism and
+sacrifices in Hollywood. Human sacrifice rituals would obviously make the
+participants in the ritual blackmailable as willing participants of a ritual.
