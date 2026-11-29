@@ -36,6 +36,5 @@ written one.
 
 Satanists.
 
-Funded by the Rothschilds. Sits on the whore
 The whore of babylon is still human.
 Satan is man that is not.

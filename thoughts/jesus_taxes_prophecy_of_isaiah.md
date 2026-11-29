@@ -361,9 +361,7 @@ revolt, even as he clearly protested taxes esp the temple tax).
 
 I'm just making a side point that Sanhedrin had legitimate fear of Jesus and
 what he was doing. Knowing this I blame them a little less than I used to, and
-I can see why Jesus would forgive them. They are not like Rothschilds today who
-intentionally mislead people with the funding of mistranslations for their own
-agenda; whether or not they are bound by God to act as Satan.
+I can see why Jesus would forgive them.
 
 I advise you to open your mind, refer again to the bold text above, and
 metanoia, because it is time.

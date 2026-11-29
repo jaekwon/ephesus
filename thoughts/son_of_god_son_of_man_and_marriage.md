@@ -384,9 +384,7 @@ even as Jesus himself is both Son of God and Son of man.
 
 Here Jesus refers to the shedding of his own blood; his own crucifixion.
 
-It can be inferred that Charlie Kirk was sacrificed by those who wish to make
-him the Lamb slain from the foundation of this world. You can see this today
-with the subversion of TPUSA. Must the Son of man of the end times, the one
+Must the Son of man of the end times, the one
 in whom Jesus is resurrected, be slain?
 
 > 5:1: And I saw in the right hand of him that sat on the throne a book written
