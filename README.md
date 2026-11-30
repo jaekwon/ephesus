@@ -50,7 +50,7 @@ Also, keep in mind:
    judgement on any members or clergy of the Catholic Church, nor does any
    criticism of the Bablyonian Talmud imply any judgement of the Jewish people.
 
- * "The eye is the lamp of the body. If your eyes are good,d your whole body
+ * "The eye is the lamp of the body. If your eyes are good, your whole body
    will be full of light. But if your eyes are bad, your whole body will be full
    of darkness. If then the light within you is darkness, how great is that
    darkness!" - while the words of the bible are good, overly focusing on the
@@ -59,27 +59,26 @@ Also, keep in mind:
 
 # Why Jesus Spoke in Parables
 
-> And the disciples came, and said unto him, **Why speakest thou unto them in
-> parables**?  He answered and said unto them, Because it is given unto you **to
-> know the mysteries of the kingdom of heaven, but to them it is not given**.
-> For whosoever hath, to him shall be given, and he shall have more abundance:
-> but whosoever hath not, from him shall be taken away even that he hath.
-> Therefore speak I to them in parables: **because they seeing see not; and
-> hearing they hear not, neither do they understand.** And in them is fulfilled
-> the prophecy of Esaias, which saith, By hearing ye shall hear, and shall not
-> understand; and seeing ye shall see, and shall not perceive: For this
-> people's heart is waxed gross, and their ears are dull of hearing, and their
-> eyes they have closed; lest at any time they should see with their eyes, and
-> hear with their ears, and should understand with their heart, and **should be
-> converted, and I should heal them**.
-> - Matthew 13:10-15
+> Then the disciples came to Jesus and asked, “**Why do You speak to the people
+> in parables**?” He replied, “**The knowledge of the mysteries of the kingdom
+> of heaven has been given to you, but not to them**. Whoever has will be given
+> more, and he will have an abundance. Whoever does not have, even what he has
+> will be taken away from him. This is why I speak to them in parables:
+> ‘**Though seeing, they do not see; though hearing, they do not hear or
+> understand.**’ In them the prophecy of Isaiah is fulfilled: ‘You will be ever
+> hearing but never understanding; you will be ever seeing but never
+> perceiving. For this people’s heart has grown callous; they hardly hear with
+> their ears, and they have closed their eyes. Otherwise they might see with
+> their eyes, hear with their ears, understand with their hearts, and **turn,
+> and I would heal them**.’”
+> - Matthew 13:10-15 (BSB)
 
 For two thousand years, "they seeing not" would not understand.
 
-> But in the days of the voice of the seventh angel, when he shall begin to
-> sound, **the mystery of God should be finished**, as he hath declared to his
-> servants the prophets.
-> - Revelation 10:7
+> But in the days of the voice of the seventh angel, when he begins to sound
+> his trumpet, **the mystery of God will be fulfilled**, just as He proclaimed
+> to His servants the prophets.
+> - Revelation 10:7 (BSB)
 
 But the time of the mysteries has finished, as of the end of 2024, because it
 is seven years after the Sept 23rd 2017 Revelation 12 sign, and also the voice
@@ -91,19 +90,19 @@ Revelation 12:1 encodes the date and time of Sept 23rd, 2017.
 
 ### Revelation 12 is a Celestial Timestamp
 
-> And God said, **Let there be lights in the firmament of the heaven** to
-> divide the day from the night; **and let them be for signs**, and for
-> seasons, and for days, and years:
-> - Genesis 1:14
+> And God said, “**Let there be lights in the expanse of the sky** to
+> distinguish between the day and the night, **and let them be signs** to mark
+> the seasons and days and years.”
+> - Genesis 1:14 (BSB)
 
 Genesis clearly says that the stars may be used for signs. This was how the Magi
 found Jesus in Bethlehem.
 
-> Now when Jesus was born in Bethlehem of Judaea in the days of Herod the
-> king, behold, there came wise men from the east to Jerusalem, Saying, **Where
-> is he that is born King of the Jews? for we have seen his star in the east**,
-> and are come to worship him.
-> - Matthew 2:1
+> After Jesus was born in Bethlehem in Judea, during the time of King Herod,
+> Magi from the east arrived in Jerusalem, asking, “**Where is the One who has
+> been born King of the Jews? We saw His star in the east** and have come to
+> worship Him.”
+> - Matthew 2:1-2 (BSB)
 
 This sign was a real historical event, known as the Star of Bethlehem, 3 BC, and
 can be observed with astronomy software.
@@ -147,7 +146,7 @@ encoded in verse 12 of the Book of Revelation:
 > for to devour her child as soon as it was born. And she brought forth a man
 > child, who was to rule all nations with a rod of iron: and her child was
 > caught up unto God, and to his throne.
-> - Revelation 11:19-12:5
+> - Revelation 11:19-12:5 (KJV)
 
 This sign happens uniquely on Sept 23rd, 2017, discovered by Luis Vega in 2008
 using astronomy software.
@@ -195,15 +194,15 @@ eschatology *ought to* apply to our present year.
 
 #### 1. We are Entering the 7th Day of the Great Week
 
-> And **on the seventh day God ended his work which he had made**; and he rested
-> on the seventh day from all his work which he had made. And God blessed the
-> seventh day, and sanctified it: because that in it he had rested from all his
-> work which God created and made.
-> - Genesis 2:2-3
+> And **by the seventh day God had finished the work He had been doing**; so on
+> that day He rested from all His work. Then God blessed the seventh day and
+> sanctified it, because on that day He rested from all the work of creation
+> that He had accomplished.
+> - Genesis 2:2-3 (BSB)
 
-> For **a thousand years in thy sight are but as yesterday when it is past, and
-> as a watch in the night**.
-> - Psalms 90:4
+> For **in Your sight a thousand years are but a day that passes, or a watch of
+> the night**.
+> - Psalms 90:4 (BSB)
 
 In the Old Testament there is an allusion to the correspondence between each
 day in Genesis representing a thousand years. As of the 2020s, we are on the
@@ -216,9 +215,9 @@ was no earlier than 6000 years ago, from Mesopotamia (c. 3400–3100 BCE).)
 
 In the New Testament this correspondence is revisited explicitly.
 
-> But, beloved, be not ignorant of this one thing, that **one day is with the
-> Lord as a thousand years, and a thousand years as one day**.
-> - 2 Peter 3:8
+> Beloved, do not let this one thing escape your notice: **With the Lord a day
+> is like a thousand years, and a thousand years are like a day**.
+> - 2 Peter 3:8 (BSB)
 
 The Epistle of Barnabas, an early Christian text from the late 1st or early 2nd
 century CE, makes this correspondence explicit:
@@ -232,11 +231,11 @@ century CE, makes this correspondence explicit:
 
 Furthermore, Jesus spoke of rising again on the third day.
 
-> Behold, we go up to Jerusalem; and the Son of man shall be betrayed unto the
-> chief priests and unto the scribes, and they shall condemn him to death, And
-> shall deliver him to the Gentiles to mock, and to scourge, and to crucify
-> him: and **the third day he shall rise again**.
-> - Matthew 20:18-19, Jesus.
+> “Look, we are going up to Jerusalem, and the Son of Man will be delivered
+> over to the chief priests and scribes. They will condemn Him to death and
+> will deliver Him over to the Gentiles to be mocked and flogged and crucified.
+> And **on the third day He will be raised to life**.”
+> - Matthew 20:18-19 (BSB), Jesus.
 
 Thus the days since the first biblical man can be mapped onto the seven day
 week, with the seventh Sabbath day of rest corresponding to the resurrection of
@@ -264,12 +263,12 @@ As mentioned before, the 7th Day of the Great Week corresponds to the 3rd day
 since Jesus. And applying the same logic of "one day is a thousand years", we
 get the same 3rd millennium CE.
 
-> And he laid hold on the dragon, that old serpent, which is the Devil, and
-> Satan, **and bound him a thousand years**, And cast him into the bottomless
-> pit (e.g. land of the dead), and shut him up, and set a seal upon him, that
-> he should deceive the nations no more, **till the thousand years should be
-> fulfilled** and after that he must be loosed a little season.
-> - Revelation 20:2-3
+> He seized the dragon, that ancient serpent who is the devil and Satan, **and
+> bound him for a thousand years**. And he threw him into the Abyss (e.g. land
+> of the dead), shut it, and sealed it over him, so that he could not deceive
+> the nations **until the thousand years were complete**. After that, he must
+> be released for a brief period of time.
+> - Revelation 20:2-3 (BSB)
 
 The seal is set upon the dragon for the 7th Day of rest. After that, the Great
 Week doesn't really repeat again, but rather something else happens, which is
@@ -284,10 +283,10 @@ second is after the dragon is cast down to earth, and chases after her again
 of a great eagle to fly into the wilderness for a time (1 year), times (2
 years), and half a time (6 months) again.
 
-> But **in the days of the voice of the seventh angel**, when he shall begin to
-> sound, **the mystery of God should be finished**, as he hath declared to his
-> servants the prophets.
-> - Revelation 10:7
+> But **in the days of the voice of the seventh angel**, when he begins to
+> sound his trumpet, **the mystery of God will be fulfilled**, just as He
+> proclaimed to His servants the prophets.
+> - Revelation 10:7 (BSB)
 
 August 17th, 2024 marks exactly 1260 plus 1260 days since September 23rd, 2017
 — the date encoded in Revelation 12:1.
@@ -299,95 +298,93 @@ Next, Revelation 13:1 introduces the first beast ("the Beast") and Second Beast
 
 The First and Second Beasts are introduced immediately after in Revelation 13.
 
-> And I stood upon the sand of the sea, and saw **a beast rise up out of the
-> sea, having seven heads and ten horns, and upon his horns ten crowns, and
-> upon his heads the name of blasphemy**. And the beast which I saw was like
-> unto a leopard, and his feet were as the feet of a bear, and his mouth as the
-> mouth of a lion: and **the dragon (Satan) gave him his power**, and his seat,
-> and great authority. And **I saw one of his heads as it were wounded to
-> death**; and **his deadly wound was healed**: and all the world wondered
-> after the beast. And they worshipped the dragon which gave power unto the
-> beast: and they worshipped the beast, saying, Who is like unto the beast? who
-> is able to make war with him? And there was given unto him a mouth speaking
-> great things and blasphemies; and **power was given unto him to continue
-> forty and two months**. And he opened his mouth in blasphemy against God, to
-> blaspheme his name, and his tabernacle, and them that dwell in heaven. And it
-> was given unto him to **make war with the saints, and to overcome them**: and
-> power was given him over all kindreds, and tongues, and nations. And all that
-> dwell upon the earth shall worship him, whose names are not written in the
-> book of life of the Lamb slain from the foundation of the world.
-> - Revelation 13:1-8 the First Beast
+> Then I saw **a beast with ten horns and seven heads rising out of the sea.
+> There were ten royal crowns on its horns and blasphemous names on its
+> heads**. The beast I saw was like a leopard, with the feet of a bear and the
+> mouth of a lion. And **the dragon (Satan) gave the beast his power** and his
+> throne and great authority. **One of the heads of the beast appeared to have
+> been mortally wounded**. But **the mortal wound was healed**, and the whole
+> world marveled and followed the beast. They worshiped the dragon who had
+> given authority to the beast, and they worshiped the beast, saying, “Who is
+> like the beast, and who can wage war against it?” The beast was given a mouth
+> to speak arrogant and blasphemous words, and **authority to act for 42
+> months**. And the beast opened its mouth to speak blasphemies against God and
+> to slander His name and His tabernacle—those who dwell in heaven. Then the
+> beast was permitted to **wage war against the saints and to conquer them**,
+> and it was given authority over every tribe and people and tongue and nation.
+> And all who dwell on the earth will worship the beast—all whose names have
+> not been written from the foundation of the world in the Book of Life
+> belonging to the Lamb who was slain.
+> - Revelation 13:1-8 (BSB) the First Beast
 
 His "deadly" head wound was miraculously healed, and power will be given to him
 for 3.5 years. Sound familiar? Former president Trump is explicitly playing
 this role. He's not himself the beast of course; he represents something
 greater.
 
-> And the angel said unto me, Wherefore didst thou marvel? I will tell thee the
-> mystery of the woman, and of the beast that carrieth her, which hath the
-> seven heads and ten horns. **The beast that thou sawest was, and is not; and
-> shall ascend out of the bottomless pit (e.g. land of the dead), and go into
-> perdition**: and they that dwell on the earth shall wonder, whose names were
-> not written in the book of life from the foundation of the world, when they
-> behold the beast that was, and is not, and yet is. And here is the mind which
-> hath wisdom. **The seven heads are seven mountains, on which the woman
-> sitteth**. And **there are seven kings: five are fallen, (Egypt, Babylon,
-> Persia,..., ancient empires) and one is (Rome, at the time of writing,
-> followed by Byzantine), and the other is not yet come (British?); and when he
-> cometh, he must continue a short space**. And **the beast that was, and is
-> not, even he is the eighth, and is of the seven, and goeth into perdition**.
-> And **the ten horns which thou sawest are ten kings, which have received no
-> kingdom as yet; but receive power as kings one hour with the beast**. These
-> have one mind, and shall give their power and strength unto the beast.
-> **These shall make war with the Lamb, and the Lamb shall overcome them: for
-> he is Lord of lords, and King of kings**: and they that are with him are
-> called, and chosen, and faithful. And he saith unto me, **The waters which
-> thou sawest, where the whore sitteth, are peoples, and multitudes, and
-> nations, and tongues**. And the ten horns which thou sawest upon the beast,
-> these shall hate the whore, and shall make her desolate and naked, and shall
-> eat her flesh, and burn her with fire. For God hath put in their hearts to
-> fulfil his will, and to agree, and give their kingdom unto the beast, until
-> the words of God shall be fulfilled.
-> - Revelation 17:7-17
+> “Why are you so amazed?” said the angel. “I will tell you the mystery of the
+> woman and of the beast that carries her, which has the seven heads and ten
+> horns. **The beast that you saw—it was, and now is no more, but is about to
+> come up out of the Abyss (e.g. land of the dead) and go to its destruction**.
+> And those who dwell on the earth whose names were not written in the Book of
+> Life from the foundation of the world will marvel when they see the beast
+> that was, and is not, and yet will be. This calls for a mind with wisdom.
+> **The seven heads are seven mountains on which the woman sits**. **There are
+> also seven kings. Five have fallen (Egypt, Babylon, Persia,..., ancient
+> empires), one is (Rome, at the time of writing, followed by Byzantine), and
+> the other has not yet come (British?). But when he does come, he must remain
+> for only a little while**. **The beast that was, and now is not, is an eighth
+> king, who belongs to the other seven and is going into destruction**. **The
+> ten horns you saw are ten kings who have not yet received a kingdom, but will
+> receive one hour of authority as kings along with the beast**. These kings
+> have one purpose: to yield their power and authority to the beast. **They
+> will make war against the Lamb, and the Lamb will triumph over them, because
+> He is Lord of lords and King of kings**; and He will be accompanied by His
+> called and chosen and faithful ones.” Then the angel said to me, “**The
+> waters you saw, where the prostitute was seated, are peoples and multitudes
+> and nations and tongues**. And the ten horns and the beast that you saw will
+> hate the prostitute. They will leave her desolate and naked, and they will
+> eat her flesh and burn her with fire. For God has put it into their hearts to
+> carry out His purpose by uniting to give their kingdom to the beast, until
+> the words of God are fulfilled.”
+> - Revelation 17:7-17 (BSB)
 
 The First Beast is not one man, but rather a global empire that carried with
 it the "woman" in scarlet and purple.
 
-> And whereas thou sawest the feet and toes, part of potters' clay, and part of
-> iron, the kingdom shall be divided; but there shall be in it of the strength
-> of the iron, forasmuch as thou sawest the iron mixed with miry clay. And **as
-> the toes of the feet were part of iron, and part of clay, so the kingdom
-> shall be partly strong, and partly broken**. And whereas thou sawest iron
-> mixed with miry clay, they shall mingle themselves with the seed of men: but
-> they shall not cleave one to another, even as iron is not mixed with clay.
-> And **in the days of these kings shall the God of heaven set up a kingdom,
-> which shall never be destroyed: and the kingdom shall not be left to other
-> people (but the saints, the numbered remnants, the multitudes), but it shall
-> break in pieces and consume all these kingdoms, and it shall stand for
-> ever**.
-> - Daniel 2:41-44
+> And just as you saw that the feet and toes were made partly of fired clay and
+> partly of iron, so this will be a divided kingdom, yet some of the strength
+> of iron will be in it—just as you saw the iron mixed with clay. And **as the
+> toes of the feet were partly iron and partly clay, so this kingdom will be
+> partly strong and partly brittle**. As you saw the iron mixed with clay, so
+> the peoples will mix with one another but will not hold together any more
+> than iron mixes with clay. **In the days of those kings, the God of heaven
+> will set up a kingdom that will never be destroyed, nor will it be left to
+> another people (but the saints, the numbered remnants, the multitudes). It
+> will shatter all these kingdoms and bring them to an end, but will itself
+> stand forever**.
+> - Daniel 2:41-44 (BSB)
 
 ## The Second Beast
 
-> And I beheld another beast coming up out of the earth; and **he had two horns
-> like a lamb (like unto Jesus)**, and **he spake as a dragon (with
-> authority)**. And he exerciseth all the power of the first beast before him,
-> and **causeth the earth and them which dwell therein to worship the first
-> beast, whose deadly wound was healed**. And **he doeth great wonders, so that
-> he maketh fire come down from heaven on the earth in the sight of men**,
-> And deceiveth them that dwell on the earth by the means of those miracles
-> which he had power to do in the sight of the beast; saying to them that dwell
-> on the earth, that they should make an image to the beast, which had the
-> wound by a sword, and did live. And **he had power to give life unto the
-> image of the beast, that the image of the beast should both speak,** and
-> cause that as many as would not worship the image of the beast should be
-> killed. And **he causeth all, both small and great, rich and poor, free and
-> bond, to receive a mark** in their right hand, or in their foreheads: And
-> **that no man might buy or sell, save he that had the mark, or the name of the
-> beast, or the number of his name**.  Here is wisdom.  Let him that hath
-> understanding count the number of the beast: for it is the number of a man;
-> and his number is Six hundred threescore and six.
-> - Revelation 13:11-18
+> Then I saw another beast rising out of the earth. **This beast had two horns
+> like a lamb (like unto Jesus)**, but **spoke like a dragon (with
+> authority)**. And this beast exercised all the authority of the first beast
+> and **caused the earth and those who dwell in it to worship the first beast,
+> whose mortal wound had been healed**. And **the second beast performed great
+> signs, even causing fire from heaven to come down to earth in the presence of
+> the people**. Because of the signs it was given to perform on behalf of the
+> first beast, it deceived those who dwell on the earth, telling them to make
+> an image to the beast that had been wounded by the sword and yet had lived.
+> **The second beast was permitted to give breath to the image of the first
+> beast, so that the image could speak** and cause all who refused to worship
+> it to be killed. And **the second beast required all people, small and great,
+> rich and poor, free and slave, to receive a mark** on their right hand or on
+> their forehead, **so that no one could buy or sell unless he had the mark—the
+> name of the beast or the number of its name**. Here is a call for wisdom: Let
+> the one who has insight calculate the number of the beast, for it is the
+> number of a man, and that number is 666.
+> - Revelation 13:11-18 (BSB)
 
 ## The Mark of the Beast
 
@@ -447,7 +444,7 @@ men. But it's not that; it is a puzzle to be solved.
 > thousand two hundred and threescore days, clothed in sackcloth**. These **are
 > the two olive trees, and the two candlesticks standing before the God of the
 > earth**.
-> - Revelation 11:3-4
+> - Revelation 11:3-4 (KJV)
 
 And what are candlesticks that are standing before the God of the earth?
 
@@ -455,7 +452,7 @@ And what are candlesticks that are standing before the God of the earth?
 > seven golden candlesticks. The seven stars are the angels of the seven
 > churches: and **the seven candlesticks which thou sawest are the seven
 > churches**.
-> - Revelation 1:20
+> - Revelation 1:20 (KJV)
 
 The seven spirits are given unto the seven churches, to whom seven letters are
 written in the beginning of the Book of Revelation. Of the seven, only two are
@@ -499,40 +496,39 @@ Christianity in its own birthplace is not coincidental.
 > BABYLON THE GREAT, THE MOTHER OF HARLOTS AND ABOMINATIONS OF THE EARTH**. And
 > **I saw the woman drunken with the blood of the saints, and with the blood of
 > the martyrs of Jesus**: and when I saw her, I wondered with great admiration.
-> - Revelation 17:3-6
+> - Revelation 17:3-6 (KJV)
 
-> And **the woman which thou sawest is that great city, which reigneth over the
-> kings of the earth**.
-> - Revelation 17:18
+> And **the woman you saw is the great city that rules over the kings of the
+> earth**.
+> - Revelation 17:18 (BSB)
 
-> And **the great city was divided into three parts**, and the cities of the
-> nations fell: and great Babylon came in remembrance before God, to give unto
-> her the cup of the wine of the fierceness of his wrath.
-> - Revelation 16:19
+> **The great city was split into three parts**, and the cities of the nations
+> collapsed. And God remembered Babylon the great and gave her the cup of the
+> wine of the fury of His wrath.
+> - Revelation 16:19 (BSB)
 
-> And after these things I saw another angel come down from heaven, having
-> great power; and the earth was lightened with his glory. And he cried
-> mightily with a strong voice, saying, **Babylon the great is fallen, is
-> fallen, and is become the habitation of devils, and the hold of every foul
-> spirit, and a cage of every unclean and hateful bird**. For **all nations
-> have drunk of the wine of the wrath of her fornication, and the kings of the
-> earth have committed fornication with her, and the merchants of the earth are
-> waxed rich through the abundance of her delicacies**. And I heard another
-> voice from heaven, saying, Come out of her, my people, that ye be not
-> partakers of her sins, and that ye receive not of her plagues. For her sins
-> have reached unto heaven, and God hath remembered her iniquities. Reward her
-> even as she rewarded you, and double unto her double according to her works:
-> in the cup which she hath filled fill to her double. How much she hath
-> glorified herself, and lived deliciously, so much torment and sorrow give
-> her: for she saith in her heart, **I sit a queen, and am no widow, and shall
-> see no sorrow**. Therefore shall her plagues come in one day, death, and
-> mourning, and famine; and she shall be utterly burned with fire: for strong
-> is the Lord God who judgeth her. And the kings of the earth, who have
-> committed fornication and lived deliciously with her, shall bewail her, and
-> lament for her, when they shall see the smoke of her burning, Standing afar
-> off for the fear of her torment, saying, Alas, alas, that great city Babylon,
-> that mighty city! for in one hour is thy judgment come.
-> - Revelation 18:1-10
+> After this I saw another angel descending from heaven with great authority,
+> and the earth was illuminated by his glory. And he cried out in a mighty
+> voice: “**Fallen, fallen is Babylon the great! She has become a lair for
+> demons and a haunt for every unclean spirit, every unclean bird, and every
+> detestable beast**. **All the nations have drunk the wine of the passion of
+> her immorality. The kings of the earth were immoral with her, and the
+> merchants of the earth have grown wealthy from the extravagance of her
+> luxury**.” Then I heard another voice from heaven say: “Come out of her, My
+> people, so that you will not share in her sins or contract any of her
+> plagues. For her sins are piled up to heaven, and God has remembered her
+> iniquities. Give back to her as she has done to others; pay her back double
+> for what she has done; mix her a double portion in her own cup. As much as
+> she has glorified herself and lived in luxury, give her the same measure of
+> torment and grief. In her heart she says, ‘**I sit as queen; I am not a widow
+> and will never see grief**.’ Therefore her plagues will come in one day—death
+> and grief and famine—and she will be consumed by fire, for mighty is the Lord
+> God who judges her.” Then the kings of the earth who committed sexual
+> immorality and lived in luxury with her will weep and wail at the sight of
+> the smoke rising from the fire that consumes her. In fear of her torment,
+> they will stand at a distance and cry out: “Woe, woe to the great city, the
+> mighty city of Babylon! For in a single hour your judgment has come.”
+> - Revelation 18:1-10 (BSB)
 
 What follows traces the thread of Babylon through several domains: its
 mythological origins in the incestuous cults of Egypt and Mesopotamia, its
@@ -585,11 +581,11 @@ before that from the Phoenicians with a hypothetical cult of Dagon. The Old
 Testament isn't clear on Tammuz nor Dagon, but does mention them as opposing
 God.
 
-> Then he brought me to the door of the gate of the LORD'S house which was
-> toward the north; and, **behold, there sat women weeping for Tammuz**. Then
-> said he unto me, Hast thou seen this, O son of man? turn thee yet again, and
-> **thou shalt see greater abominations than these**.
-> -- Ezekiel 8:14-15,
+> Then He brought me to the entrance of the north gate of the house of the
+> LORD, and I saw **women sitting there, weeping for Tammuz**. “Son of man,” He
+> said to me, “do you see this? Yet **you will see even greater abominations
+> than these**.”
+> -- Ezekiel 8:14-15 (BSB)
 
 These aren't mere speculation; it is a recurring theme from ancient Babylon.
 Here's a tablet from the city of Donnu.
@@ -604,26 +600,25 @@ In Phoenician mythology, Ouranos married his sister Ge and begat Dagon
 Ouranos literally means heaven, and from this ancient name comes Uranus
 the planet.
 
-> But we will certainly do whatsoever thing goeth forth out of our own mouth,
-> to burn incense unto the **queen of heaven**, and to pour out drink offerings
-> unto her, as we have done, we, and our fathers, our kings, and our princes,
-> in the cities of Judah, and in the streets of Jerusalem: for then had we
-> plenty of victuals, and were well, and saw no evil.
-> - Jeremiah 44:17
+> Instead, we will do everything we vowed to do: We will burn incense to the
+> **Queen of Heaven** and offer drink offerings to her, just as we, our
+> fathers, our kings, and our officials did in the cities of Judah and in the
+> streets of Jerusalem. At that time we had plenty of food and good things, and
+> we saw no disaster.
+> - Jeremiah 44:17 (BSB)
 
-> And when they arose early on the morrow morning, **behold, Dagon was fallen
-> upon his face to the ground before the ark of the LORD**; and the head of
-> Dagon and both the palms of his hands were cut off upon the threshold; only
-> the stump of Dagon was left to him.
-> -- 1 Samuel 5:4
+> But when they got up early the next morning, **there was Dagon, fallen on his
+> face before the ark of the LORD**, with his head and his hands broken off and
+> lying on the threshold. Only the torso remained.
+> -- 1 Samuel 5:4 (BSB)
 
 ### Babylon in the Church
 
-> Then said he unto the disciples, It is impossible but that offences will
-> come: but **woe unto him, through whom they come**! **It were better for him
-> that a millstone were hanged about his neck, and he cast into the sea, than
-> that he should offend (scandalize) one of these little ones**.
-> - Luke 17:1-2, Jesus, "Temptations and Trespasses"
+> Jesus said to His disciples, “It is inevitable that stumbling blocks will
+> come, but **woe to the one through whom they come**! **It would be better for
+> him to have a millstone hung around his neck and to be thrown into the sea
+> than to cause one of these little ones to stumble (scandalize)**.”
+> - Luke 17:1-2 (BSB), Jesus, "Temptations and Trespasses"
 
 Dr. John MacArthur examines Jesus’ use of woe in the Bible: “In His castigation
 of the false Jewish leaders, Jesus repeatedly used two words, woe, and
@@ -636,15 +631,15 @@ were doomed to hell under God’s righteous and just wrath. When God utters Woe
 against evil men He sets divine judgment in motion” (The MacArthur New
 Testament Commentary: Matthew 16—23, ch. 35, Moody Publishers, 1988, p. 375).
 
-> But **woe unto you, scribes and Pharisees, hypocrites**! for ye shut up the
-> kingdom of heaven against men: for ye neither go in yourselves, neither
-> suffer ye them that are entering to go in.
-> - Matthew 23:13, Jesus
+> **Woe to you, scribes and Pharisees, you hypocrites**! You shut the kingdom
+> of heaven in men’s faces. You yourselves do not enter, nor will you let in
+> those who wish to enter.
+> - Matthew 23:13 (BSB), Jesus
 
-> Wherefore ye be witnesses unto yourselves, that **ye are the children of them
-> which killed the prophets.  Fill ye up then the measure of your fathers.  Ye
-> serpents, ye generation of vipers, how can ye escape the damnation of hell?**
-> - Matthew 23:31-33, Jesus, to the scribes and Pharisees
+> So you testify against yourselves that **you are the sons of those who
+> murdered the prophets. Fill up, then, the measure of the sin of your fathers.
+> You snakes! You brood of vipers! How will you escape the sentence of hell?**
+> - Matthew 23:31-33 (BSB), Jesus, to the scribes and Pharisees
 
 Jesus was perhaps the first and still only deified figure who condemned those
 who "scandalize" children. He is the protector of children, in spirit and in
@@ -708,30 +703,29 @@ Trump represents the First Beast of Revelation: Freemasonry helping build the
 new Babylon, with an ear that was "miraculously healed", just as the head of
 the First Beast.
 
-> And the ten horns which thou sawest upon the beast, these shall hate the
-> whore, and shall make her desolate and naked, and shall eat her flesh, and
-> burn her with fire.
-> - Revelation 17:16
+> And the ten horns and the beast that you saw will hate the prostitute. They
+> will leave her desolate and naked, and they will eat her flesh and burn her
+> with fire.
+> - Revelation 17:16 (BSB)
 
 Jesus said, from vows such as those Freemasons swear to protect each other
 over others, comes evil.
 
-> Again, ye have heard that it hath been said by them of old time, Thou shalt
-> not forswear thyself, but shalt perform unto the Lord thine oaths: But I say
-> unto you, **Swear not at all**; neither by heaven; for it is God's throne:
-> Nor by the earth; for it is his footstool: neither by Jerusalem; for it is
-> the city of the great King. Neither shalt thou swear by thy head, because
-> thou canst not make one hair white or black. But **let your communication be,
-> Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil**.
-> - Matthew 5:33-37
+> Again, you have heard that it was said to the ancients, ‘Do not break your
+> oath, but fulfill your vows to the Lord.’ But I tell you **not to swear at
+> all**: either by heaven, for it is God’s throne; or by the earth, for it is
+> His footstool; or by Jerusalem, for it is the city of the great King. Nor
+> should you swear by your head, for you cannot make a single hair white or
+> black. Simply **let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ Anything more
+> comes from the evil one**.
+> - Matthew 5:33-37 (BSB)
 
 Could even the beast be forgiven?
 
-> Take heed to yourselves: If thy brother trespass against thee, rebuke him;
-> and if he repent, forgive him. And if he trespass against thee seven times in
-> a day, and seven times in a day turn again to thee, saying, I repent; thou
-> shalt forgive him.
-> - Luke 17:3-4
+> Watch yourselves. If your brother sins, rebuke him; and if he repents,
+> forgive him. Even if he sins against you seven times in a day, and seven
+> times returns to say, ‘I repent,’ you must forgive him.
+> - Luke 17:3-4 (BSB)
 
 ### Babylon in the Talmud
 
@@ -787,8 +781,9 @@ Babylonian Talmud:
 
 Old Testament:
 
-> Like a madman shooting firebrands or deadly arrows is a man who deceives his
-> neighbor and says, “I was only joking!” --Proverbs 26:18-19
+> Like a madman shooting firebrands and deadly arrows, so is the man who
+> deceives his neighbor and says, “I was only joking!”
+> --Proverbs 26:18-19 (BSB)
 
 Babylonian Talmud:
 
@@ -818,21 +813,22 @@ Babylonian Talmud:
 
 Torah:
 
-> "Thou shalt neither vex a stranger, nor oppress him: for ye were strangers in
-> the land of Egypt." --Exodus 22:21
+> "You must not exploit or oppress a foreign resident, for you yourselves were
+> foreigners in the land of Egypt." --Exodus 22:21 (BSB)
 
-> "You shall not oppress a stranger, since you yourselves know the feelings of a
-> stranger, for you also were strangers in the land of Egypt." --Exodus 23:9
+> "Do not oppress a foreign resident, since you yourselves know how it feels to
+> be foreigners; for you were foreigners in the land of Egypt."
+> --Exodus 23:9 (BSB)
 
-> "Do not defraud or rob your neighbor. "Do not make your hired workers wait
-> until the next day to receive their pay." -- Leviticus 19:13
+> "You must not defraud your neighbor or rob him. You must not withhold until
+> morning the wages due a hired hand." -- Leviticus 19:13 (BSB)
 
-> "And if a stranger sojourn with thee in your land, ye shall not vex him."
-> -- Leviticus 19:33
+> "When a foreigner resides with you in your land, you must not oppress him."
+> -- Leviticus 19:33 (BSB)
 
-> "The alien living with you must be treated as one of your native-born. Love
-> him as yourself, for you were aliens in Egypt. I am the LORD your God." --
-> Leviticus 19:34
+> "You must treat the foreigner living among you as native-born and love him as
+> yourself, for you were foreigners in the land of Egypt. I am the LORD your
+> God." -- Leviticus 19:34 (BSB)
 
 Babylonian Talmud:
 
@@ -845,9 +841,9 @@ Babylonian Talmud:
 
 Torah:
 
-> "Six days thou shalt do thy work, and on the seventh day thou shalt rest:
-> that thine ox and thine ass may rest, and the son of thy handmaid, and the
-> stranger, may be refreshed." -- Exodus 23:12
+> "For six days you are to do your work, but on the seventh day you must cease,
+> so that your ox and your donkey may rest and the son of your maidservant may
+> be refreshed, as well as the foreign resident." -- Exodus 23:12 (BSB)
 
 Babylonian Talmud:
 
@@ -856,8 +852,8 @@ Babylonian Talmud:
 
 Torah:
 
-> The children that are begotten of them shall enter into the congregation of
-> the LORD in their third generation. -- Deuteronomy 23:8
+> The third generation of children born to them may enter the assembly of the
+> LORD. -- Deuteronomy 23:8 (BSB)
 
 #### On Abuse
 
@@ -963,12 +959,12 @@ Israelites, but the three feathers are curled on top in the form of the Hebrew
 letter Vav (ו), the sixth letter of the Hebrew alphabet. The three feathers
 therefore spell Vav Vav Vav, or 666.
 
-> And he causeth all, both small and great, rich and poor, free and bond, to
-> receive a mark in their right hand, or in their foreheads: And that no man
-> might buy or sell, save he that had the mark, or the name of the beast, or
-> the number of his name. Here is wisdom. Let him that hath understanding count
-> **the number of the beast: for it is the number of a man; and his number is
-> Six hundred threescore and six**. - Revelation 13:16-18 on the Mark of the
+> And the second beast required all people, small and great, rich and poor,
+> free and slave, to receive a mark on their right hand or on their forehead,
+> so that no one could buy or sell unless he had the mark—the name of the beast
+> or the number of its name. Here is a call for wisdom: Let the one who has
+> insight calculate **the number of the beast, for it is the number of a man,
+> and that number is 666**. - Revelation 13:16-18 (BSB) on the Mark of the
 > Beast.
 
 In the middle of the shield is a smaller shield with the "juddenhut", a hat
@@ -1151,7 +1147,7 @@ but you are not alone in this.
 > He that leadeth into captivity shall go into captivity: he that killeth with
 > the sword must be killed with the sword. Here is the patience and the faith
 > of the saints.
-> - Revelation 13:10
+> - Revelation 13:10 (KJV)
 
 --
 
@@ -1283,11 +1279,11 @@ in a society where the truth is coming out; and this is the nature of
 unstoppable light; and the NT states that everything that is hidden will be
 revealed.
 
-> For there is nothing covered, that shall not be revealed; neither hid,
-> that shall not be known. Therefore whatsoever ye have spoken in darkness
-> shall be heard in the light; and that which ye have spoken in the ear in
-> closets shall be proclaimed upon the housetops.
-> - Luke 12:2-3
+> There is nothing concealed that will not be disclosed, and nothing hidden
+> that will not be made known. What you have spoken in the dark will be heard
+> in the daylight, and what you have whispered in the inner rooms will be
+> proclaimed from the housetops.
+> - Luke 12:2-3 (BSB)
 
 <img src="./images/hillary_censorship.png" />
 

@@ -1,10 +1,10 @@
 # The Ark of the Covenant, and how it pertains to Freemasonry, Israel, and Dolmen.
 
-> And he said unto them, Is a candle brought to be put under a bushel, or under
-> a bed? and not to be set on a candlestick? For there is nothing hid, which
-> shall not be manifested; neither was any thing kept secret, but that it
-> should come abroad. If any man have ears to hear, let him hear.
-> - Mark 4:21-23
+> Jesus also said to them, “Does anyone bring in a lamp to put it under a
+> basket or under a bed? Doesn’t he set it on a stand? For there is nothing
+> hidden that will not be disclosed, and nothing concealed that will not be
+> brought to light. If anyone has ears to hear, let him hear.”
+> - Mark 4:21-23 (BSB)
 
 NOTE: As I have no time to polish this writing, for now the facts will be
 presented without much overview except the following: once you see all the

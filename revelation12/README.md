@@ -1,8 +1,8 @@
 # The Revelation 12 sky, computed
 
-> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and
-> upon her head a crown of twelve stars.
-> - Revelation 12:1
+> And a great sign appeared in heaven: a woman clothed in the sun, with the moon under her feet and a crown of
+> twelve stars on her head.
+> - Revelation 12:1 (BSB)
 
 The reading of this verse as a picture of the sky on 23 September 2017 is given in the main [README](../README.md):
 the Sun in Virgo (clothing her), the Moon at her feet, Jupiter inside her for about a year (the child, with its
