@@ -21,7 +21,7 @@ First you must understand the differences between the following books:
    Testament comprise the Christian Bible, although the total number of books
    differ depending on the version. These books were originally written in
    Koine Greek. The first four books are known as the Gospels, or Good News.
-   _The King James Version (KJV) is perhaps the most faithful in English,
+   _The Berean Standard Bible (BSB) is perhaps the most faithful in English,
    though it is not without faults._
  * **Babylonian Talmud**: compiled by scholars in Babylonia around 500 CE, based on
    the Mishnah (written oral traditions) which was first written roughly in the
