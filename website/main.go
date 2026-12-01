@@ -6,14 +6,19 @@
 // tags in the Markdown resolve as they do on GitHub. The files are read from
 // the checkout on every request, so a git pull there is live at once.
 //
-//	website -content /srv/ephesus -listen 127.0.0.1:5001
+//	website -content /srv/ephesus -listen 127.0.0.1:5001 -data /var/lib/ephesus
 //
 // Run from website/ with no flags, it serves the checkout it sits in.
+//
+// /here, linked from nowhere, shows the visitor numbers (here.go): each page carries a small script that tells the
+// server it was opened, and the counts are kept in DATA/here.json.
 package main
 
 import (
 	"bytes"
+	"context"
 	"embed"
+	"errors"
 	"flag"
 	"fmt"
 	"html/template"
@@ -22,8 +27,11 @@ import (
 	"net/http"
 	"net/url"
 	"os"
+	"os/signal"
 	"path"
+	"path/filepath"
 	"strings"
+	"syscall"
 	"time"
 
 	"github.com/gomarkdown/markdown"
@@ -32,10 +40,10 @@ import (
 	"github.com/gomarkdown/markdown/parser"
 )
 
-// The page template and the stylesheet are built into the binary; the content
-// is read from the checkout.
+// The page templates, the stylesheets, /here's script and the country names are
+// built into the binary; the content is read from the checkout.
 //
-//go:embed home.html.tmpl static
+//go:embed home.html.tmpl here.html.tmpl countries.txt static
 var assets embed.FS
 
 var tmpl = template.Must(template.ParseFS(assets, "home.html.tmpl"))
@@ -68,9 +76,15 @@ var pages = []struct {
 func main() {
 	listen := flag.String("listen", "127.0.0.1:5001", "address to serve on")
 	content := flag.String("content", "..", "the ephesus checkout to serve (README.md at its top)")
+	data := flag.String("data", os.Getenv("STATE_DIRECTORY"), "directory for /here's counts, here.json (systemd's StateDirectory when unset; with neither, the counts are kept in memory only)")
+	geoip := flag.String("geoip", "", "DB-IP's IP-to-country lite CSV for /here's countries (default: DATA/dbip-country-lite.csv.gz, when there)")
 	flag.Parse()
 
-	h, err := newHandler(*content)
+	stats := openHere(*data)
+	if *geoip == "" && *data != "" {
+		*geoip = filepath.Join(*data, "dbip-country-lite.csv.gz")
+	}
+	h, err := newHandler(*content, stats, openGeo(*geoip), time.Now)
 	if err != nil {
 		log.Fatal(err)
 	}
@@ -80,12 +94,32 @@ func main() {
 		ReadHeaderTimeout: 10 * time.Second,
 		IdleTimeout:       2 * time.Minute,
 	}
+
+	ctx, stop := signal.NotifyContext(context.Background(), syscall.SIGINT, syscall.SIGTERM)
+	defer stop()
+	drained := make(chan struct{})
+	go func() {
+		defer close(drained)
+		<-ctx.Done()
+		shut, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+		defer cancel()
+		if err := srv.Shutdown(shut); err != nil {
+			log.Printf("shutdown: %v", err)
+		}
+		stats.save(time.Now()) // /here's counts since the last save, a minute's at most
+	}()
+
 	log.Printf("serving %s on %s", *content, *listen)
-	log.Fatal(srv.ListenAndServe())
+	if err := srv.ListenAndServe(); !errors.Is(err, http.ErrServerClosed) {
+		log.Fatal(err)
+	}
+	<-drained
 }
 
-// newHandler serves the checkout at dir, with the stylesheet under /static/.
-func newHandler(dir string) (http.Handler, error) {
+// newHandler serves the checkout at dir, with the stylesheets and /here's script
+// under /static/, and /here (here.go), which counts into stats, with each
+// visitor's country from geo (nil: none), on the clock now.
+func newHandler(dir string, stats *hereStats, geo *geoTable, now func() time.Time) (http.Handler, error) {
 	root, err := os.OpenRoot(dir)
 	if err != nil {
 		return nil, err
@@ -97,10 +131,24 @@ func newHandler(dir string) (http.Handler, error) {
 	if err != nil {
 		return nil, err
 	}
+	s := &site{root: root, fsys: root.FS()}
+	x := &here{site: s, stats: stats, geo: geo, limit: newLimiter(60, time.Second), now: now}
+	files := http.StripPrefix("/static/", http.FileServerFS(static))
 	mux := http.NewServeMux()
-	mux.Handle("/static/", http.StripPrefix("/static/", http.FileServerFS(static)))
-	mux.Handle("/", &site{root: root, fsys: root.FS()})
+	mux.Handle("/static/", files)
+	mux.Handle("GET /static/here.js", noindex(files))
+	mux.Handle("GET /here", noindex(http.HandlerFunc(x.show)))
+	mux.Handle("POST /here", noindex(http.HandlerFunc(x.hit)))
+	mux.Handle("/", s)
 	return mux, nil
+}
+
+// noindex keeps what h serves out of search: /here, the visitor numbers, and its script.
+func noindex(h http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("X-Robots-Tag", "noindex, nofollow")
+		h.ServeHTTP(w, r)
+	})
 }
 
 // site serves the checkout: Markdown rendered, everything else as it is.

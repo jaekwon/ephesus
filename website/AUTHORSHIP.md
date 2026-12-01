@@ -35,3 +35,23 @@ What this set: ephesus.church shows this repository again, from his own server.
 - "Revelation 12" in the sidebar's page list, and the page list shown on pages without headings too.
 - The deployment: `/srv/ephesus` as a checkout of GitHub's main, pulled every ten minutes, and the hardened
   systemd units in `deploy/`.
+
+## /here (2026-11-30)
+
+Jae's prompt, verbatim:
+
+> make ephesus.church/here
+
+His standing rules that shaped it: every site he asks for gets a /here of visit counts, public but linked from
+nowhere and noindex, counts only and never an address (2026-11-25), and every /here filters bots the same way
+(2026-11-27).
+
+What Claude decided on its own:
+
+- Counting in this server, carried over from adam.cloud's here.go (itself from denaro, sugar.video and
+  klash-metrics), rather than from nginx's logs, since the site has a server of its own.
+- What "what they did" counts: the pages are Jae's Markdown and carry no marked buttons, so static/here.js counts
+  the end of a long page reached, the lightbox opened, a link to another site followed, and a link to one of the
+  site's files followed (the lightbox says so with one added line in home.html.tmpl).
+- Counting a beacon only for a page the checkout has, under one name per page.
+- The page's look: the site's own type, lines and blue, with no sidebar.

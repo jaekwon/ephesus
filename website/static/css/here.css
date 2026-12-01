@@ -1,0 +1,66 @@
+/* ephesus.church/here, the visitor numbers (here.go, here.html.tmpl), in the site's own look: style.css's type,
+   lines and link blue, and the sidebar's grey for the tiles. */
+#content.here-page { padding-top: 24px; padding-bottom: 40px; }
+.here-page .home { margin: 0 0 4px; font-size: 16px; font-weight: bold; }
+.here-page .home a { color: black; text-decoration: none; }
+.here-page h1 { margin-top: 0; }
+.here-page .lede { margin: 4px 0 0; color: #777; }
+
+.here-page .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: 22px 0 0;
+  background: #ddd; border: 1px solid #ddd; border-radius: 3px; overflow: hidden; }
+.here-page .fact { background: #f9f9f9; padding: 16px 16px 14px; }
+.here-page .fact p { margin: 0; }
+.here-page .fact .big { font-size: 30px; line-height: 1; font-weight: bold; color: black; font-variant-numeric: tabular-nums; }
+.here-page .fact .label { margin-top: 8px; color: #777; font-size: 13px; }
+
+.here-page .card { border: 1px solid #ddd; border-radius: 3px; padding: 16px 18px; margin-top: 16px; min-width: 0; }
+.here-page .card h2 { margin: 0; font-size: 18px; border: 0; }
+.here-page .sub { margin: 4px 0 0; color: #777; font-size: 13px; }
+.here-page .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+.here-page .plot { position: relative; display: flex; height: 150px; margin: 30px 0 0; border-top: 1px solid #eee;
+  border-bottom: 1px solid #777; }
+.here-page .plot small { position: absolute; top: -18px; left: 0; font-size: 12px; line-height: 1; color: #777; }
+.here-page .plot > span { position: relative; flex: 1 1 0; min-width: 0; display: flex; align-items: flex-end;
+  justify-content: center; padding: 0 1px; }
+.here-page .plot i { position: relative; display: block; width: 100%; max-width: 24px; background: #4183C4;
+  border-radius: 2px 2px 0 0; font-style: normal; }
+.here-page .plot i.n { min-height: 2px; }
+.here-page .plot > span:hover i { background: #333; }
+.here-page .plot b { display: none; position: absolute; bottom: calc(100% + 6px); left: 0; z-index: 2; white-space: nowrap;
+  font-weight: normal; font-size: 12px; line-height: 1.4; padding: 4px 8px; border-radius: 3px; background: white;
+  border: 1px solid #ccc; color: #777; pointer-events: none; }
+.here-page .plot b em { font-style: normal; font-weight: bold; color: black; }
+.here-page .plot > span.r b { left: auto; right: 0; }
+.here-page .plot > span:hover b { display: block; }
+.here-page .axis { display: flex; justify-content: space-between; gap: 12px; margin: 6px 0 0; font-size: 12px; color: #777; }
+
+.here-page details { margin-top: 12px; }
+.here-page summary { cursor: pointer; color: #4183C4; font-size: 13px; }
+
+.here-page .ranks { list-style: none; margin: 12px 0 0; padding: 0; }
+.here-page .ranks li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 3.2em; gap: 10px;
+  align-items: center; margin: 6px 0; }
+.here-page .ranks span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.here-page .ranks i { display: block; height: 8px; min-width: 2px; border-radius: 0 3px 3px 0; background: #4183C4; }
+.here-page .ranks b { text-align: right; font-variant-numeric: tabular-nums; }
+.here-page .none { margin: 12px 0 0; color: #777; }
+
+.here-page .table-wrap { overflow-x: auto; margin-top: 12px; }
+.here-page table { width: 100%; margin: 0; font-variant-numeric: tabular-nums; }
+.here-page table th { text-align: left; }
+.here-page table td, .here-page thead th:not(:first-child) { text-align: right; }
+.here-page thead th, .here-page td { white-space: nowrap; }
+.here-page tbody th { font-weight: normal; overflow-wrap: anywhere; }
+.here-page .fine { margin-top: 30px; color: #777; font-size: 13px; }
+
+@media (max-width: 700px) {
+  #content.here-page { padding: 16px 16px 32px; }
+  .here-page .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .here-page .card { padding: 14px; }
+  .here-page .cols { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .here-page .plot { height: 120px; }
+  .here-page .plot > span { padding: 0 .5px; }
+  .here-page .ranks li { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 2.6em; }
+  .here-page table tr th, .here-page table tr td { padding: 5px 8px; }
+}

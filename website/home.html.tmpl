@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{.Title}} - Ephesus</title>
 <link rel="stylesheet" href="/static/css/style.css">
+<script src="/static/here.js" defer></script>
 </head>
 <body>
 <div id="layout">
@@ -68,6 +69,7 @@
       lightboxImg.src = img.src;
       lightboxImg.alt = img.alt || '';
       lightbox.classList.add('visible');
+      document.dispatchEvent(new CustomEvent('here', { detail: 'picture' })); // counted on /here (static/here.js)
     });
   });
   lightbox.addEventListener('click', function() {

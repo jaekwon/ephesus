@@ -1,7 +1,8 @@
 # ephesus (website/README.md in the ephesus repo), installed by website/deploy/install.sh: ephesus.church, the
 # repository rendered, on the loopback behind nginx (the box's ephesus_church site, with certbot's certificate).
 # It reads /srv/ephesus, the checkout that ephesus-update.timer keeps at GitHub's main, on every request, and runs
-# as a throwaway user that can write nothing and talk to nothing but the loopback.
+# as a throwaway user that can talk to nothing but the loopback and write nothing but its state directory,
+# /var/lib/ephesus: /here's counts (here.json), beside the DB-IP country table that install.sh copies there.
 [Unit]
 Description=ephesus: ephesus.church, the ephesus repository rendered
 After=network-online.target
@@ -10,9 +11,13 @@ Wants=network-online.target
 [Service]
 ExecStart=/usr/local/bin/ephesus -listen 127.0.0.1:5001 -content /srv/ephesus
 DynamicUser=yes
+StateDirectory=ephesus
+StateDirectoryMode=0700
 Restart=on-failure
 RestartSec=5
 UMask=0077
+# /here's DB-IP country table (here.go, geo.go) keeps about 52 MB resident, and about 85 MB while next month's table
+# is read in beside the old one (denaro's numbers, measured 2026-11-08).
 MemoryMax=256M
 TasksMax=128
 NoNewPrivileges=yes

@@ -7,11 +7,22 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
+	"time"
 )
 
 // checkout writes a small tree shaped like the ephesus repo, with a secret
 // beside it, and returns the handler serving the tree.
 func checkout(t *testing.T) http.Handler {
+	t.Helper()
+	h, err := newHandler(tree(t), openHere(""), nil, time.Now)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return h
+}
+
+// tree writes the small tree checkout serves and returns its folder.
+func tree(t *testing.T) string {
 	t.Helper()
 	top := t.TempDir()
 	dir := filepath.Join(top, "repo")
@@ -52,11 +63,7 @@ func checkout(t *testing.T) http.Handler {
 	if err := os.Symlink("OTHER.md", filepath.Join(dir, "alias.md")); err != nil {
 		t.Fatal(err)
 	}
-	h, err := newHandler(dir)
-	if err != nil {
-		t.Fatal(err)
-	}
-	return h
+	return dir
 }
 
 func do(h http.Handler, method, target string) *httptest.ResponseRecorder {
@@ -177,7 +184,7 @@ func TestMethods(t *testing.T) {
 }
 
 func TestNotACheckout(t *testing.T) {
-	if _, err := newHandler(t.TempDir()); err == nil {
+	if _, err := newHandler(t.TempDir(), openHere(""), nil, time.Now); err == nil {
 		t.Error("a folder without README.md was accepted")
 	}
 }

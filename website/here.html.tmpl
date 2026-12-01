@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="60">
+<meta name="robots" content="noindex, nofollow">
+<title>Who is here - Ephesus</title>
+<meta name="description" content="ephesus.church's visitor numbers, live: who is here now, visitors by hour and by day, how they came and where they are, the pages they read and what they did on them.">
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="stylesheet" href="/static/css/here.css">
+</head>
+<body>
+<div id="content" class="here-page">
+<p class="home"><a href="/">Ephesus</a></p>
+<h1>Who is here</h1>
+<p class="lede">ephesus.church's visitors: how many, how they came, where they are, what they read and what they did. Counted, never named.</p>
+
+<div class="facts">
+  <div class="fact"><p class="big">{{.Now}}</p><p class="label">Here now</p></div>
+  <div class="fact"><p class="big">{{.Today}}</p><p class="label">Visited today</p></div>
+  <div class="fact"><p class="big">{{.Visitors}}</p><p class="label">Since {{.Since}}</p></div>
+  <div class="fact"><p class="big">{{.Views}}</p><p class="label">Page views</p></div>
+</div>
+
+<section class="card">
+  <h2>Visitors by hour</h2>
+  <p class="sub">The last 48 hours, UTC</p>
+  {{.Hours}}
+  <p class="axis"><span>{{.HoursFrom}}</span><span>now</span></p>
+  <details>
+    <summary>The numbers</summary>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Hour (UTC)</th><th scope="col">Visitors</th></tr></thead>
+        <tbody>
+          {{- range .HourRows}}
+          <tr><th scope="row">{{.Label}}</th><td>{{.N}}</td></tr>
+          {{- end}}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+{{- if .Daily}}
+<section class="card">
+  <h2>Visitors by day</h2>
+  <p class="sub">Each visitor once a day, UTC; the numbers are in the table below</p>
+  {{.Daily}}
+  <p class="axis"><span>{{.DailyFrom}}</span><span>today</span></p>
+</section>
+{{- end}}
+
+<div class="cols">
+  <section class="card">
+    <h2>How they came</h2>
+    <p class="sub">The last 30 days: the site that linked here, or a link's utm_source or ref</p>
+    {{- if .From}}
+    <ol class="ranks">
+      {{- range .From}}
+      <li><span>{{.Label}}</span><i style="width:{{.Pct}}%"></i><b>{{.N}}</b></li>
+      {{- end}}
+    </ol>
+    {{- else}}
+    <p class="none">Nobody yet.</p>
+    {{- end}}
+  </section>
+  <section class="card">
+    <h2>Where they are</h2>
+    <p class="sub">The last 30 days, by country{{if .CountriesSince}}; counted since {{.CountriesSince}}{{end}}</p>
+    {{- if .Countries}}
+    <ol class="ranks">
+      {{- range .Countries}}
+      <li><span>{{.Label}}</span><i style="width:{{.Pct}}%"></i><b>{{.N}}</b></li>
+      {{- end}}
+    </ol>
+    {{- else}}
+    <p class="none">Nobody yet.</p>
+    {{- end}}
+  </section>
+</div>
+
+<section class="card">
+  <h2>Pages</h2>
+  <p class="sub">Views of each page, most viewed first</p>
+  {{- if .Pages}}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Page</th><th scope="col">Today</th><th scope="col">In all</th></tr></thead>
+      <tbody>
+        {{- range .Pages}}
+        <tr><th scope="row">{{.Label}}</th><td>{{.Today}}</td><td>{{.All}}</td></tr>
+        {{- end}}
+      </tbody>
+    </table>
+  </div>
+  {{- else}}
+  <p class="none">Nothing read yet.</p>
+  {{- end}}
+</section>
+
+<section class="card">
+  <h2>What they did on the page</h2>
+  <p class="sub">Visitors who did each, once a day for each{{if .ClicksSince}}; counted since {{.ClicksSince}}{{end}}</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col"></th><th scope="col">Today</th><th scope="col">In all</th></tr></thead>
+      <tbody>
+        {{- range .Clicks}}
+        <tr><th scope="row">{{.Label}}</th><td>{{.Today}}</td><td>{{.All}}</td></tr>
+        {{- end}}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{{- if .Days}}
+<section class="card">
+  <h2>By day</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Day (UTC)</th><th scope="col">Visitors</th><th scope="col">Views</th></tr></thead>
+      <tbody>
+        {{- range .Days}}
+        <tr><th scope="row">{{.Day}}</th><td>{{.Visitors}}</td><td>{{.Views}}</td></tr>
+        {{- end}}
+      </tbody>
+    </table>
+  </div>
+</section>
+{{- end}}
+
+<p class="fine">Counts only: no address or visitor is ever shown. A visitor is a browser that ran a page, so scanners and link previews are left out, and someone who comes back on another day counts again. Only a visitor's country is kept, from <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0), never the address. Updated every minute; last at {{.Updated}}.</p>
+</div>
+</body>
+</html>
